@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Restorer & Colorizer",
+  "description": "An application that uses AI to restore and colorize old photos. Users can upload multiple images, process them simultaneously, and download the enhanced results individually or as a single zip file.",
+  "requestFramePermissions": []
+}
